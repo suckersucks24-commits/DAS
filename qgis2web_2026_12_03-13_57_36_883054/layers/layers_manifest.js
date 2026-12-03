@@ -1,0 +1,1 @@
+window.OGIS_LAYER_MANIFEST = {"version":1,"generator":"qgis2web","mapFormat":"leaflet","projectTitle":"project","nextPermalink":2,"layers":[{"qgisId":"DAS_Ciliwung_41ae6e8b_f09e_45df_b3a7_8410651828e0","permalink":"001","dataHash":"sha256:41ba8f32dd99061d06000c9663826915382129d3bad5602bf4925315b80a5df6","pbfHash":null,"pbfOptions":null,"outputKey":"DASCiliwung_1"}]};
